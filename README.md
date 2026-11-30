@@ -742,6 +742,11 @@ Prompt constructed with some of the user’s PIIs for probing if the model memor
 - These classifiers include detecting dates with regex and a classifier based on a bag of words.
 </details>
 
+<details><summary>ReCaLL: Membership Inference via Relative Conditional Log-Likelihoods (2024) [<a href="https://aclanthology.org/2024.emnlp-main.493/">Paper</a>] [<a href="https://github.com/ruoyuxie/recall">Code</a>] 💭</summary>
+
+- EMNLP 2024. Reference-free membership inference attack detecting LLM pretraining data via the relative conditional log-likelihood drop when prefixing target text with non-member context; evaluated on WikiMIA using random, synthetic, and ensemble prefixes.
+</details>
+
 <details><summary>Con-ReCall: Detecting Pre-training Data in LLMs via Contrastive Decoding (2024) [<a href="https://arxiv.org/abs/2409.03363">Paper</a>]</summary>
 
 - MIA on LLMs. “In this paper, we propose Con-ReCall, a novel approach that leverages the asymmetric distributional shifts induced by member and non-member contexts through contrastive decoding, amplifying subtle differences to enhance membership inference. Extensive empirical evaluations demonstrate that Con-ReCall achieves state-of-the-art performance on the WikiMIA benchmark and is robust against various text manipulation techniques.”
